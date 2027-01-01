@@ -26,7 +26,7 @@ dependencies = [
   "holidays>=0.60,<1",
   "shap>=0.46,<1",
   "joblib>=1.4,<2",
-  "pyarrow>=17,<27",
+  "pyarrow>=17,<28",
 ]
 
 [project.optional-dependencies]
